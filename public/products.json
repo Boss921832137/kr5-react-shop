@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "title": "Эфиопия",
+    "category": "coffee",
+    "price": 890,
+    "isAvailable": true,
+    "description": "Цветочный вкус с нотами лимона. 250 г.",
+    "image": "images/coffee-ethiopia-400.jpg",
+    "badge": "Хит",
+    "rating": 4.8
+  },
+  {
+    "id": 2,
+    "title": "Бразилия",
+    "category": "coffee",
+    "price": 690,
+    "isAvailable": true,
+    "description": "Шоколад и орехи. 250 г.",
+    "image": "images/coffee-brazil-400.jpg",
+    "badge": "Скидка",
+    "rating": 4.8
+  },
+  {
+    "id": 3,
+    "title": "Колумбия",
+    "category": "coffee",
+    "price": 790,
+    "isAvailable": true,
+    "description": "Карамель и яблоко. 250 г.",
+    "image": "images/coffee-colombia-400.jpg",
+    "badge": "",
+    "rating": 4.8
+  },
+  {
+    "id": 4,
+    "title": "Кения",
+    "category": "coffee",
+    "price": 950,
+    "isAvailable": true,
+    "description": "Чёрная смородина и вино. 250 г.",
+    "image": "images/coffee-kenya-400.jpg",
+    "badge": "Новинка",
+    "rating": 4.8
+  },
+  {
+    "id": 5,
+    "title": "Гватемала",
+    "category": "coffee",
+    "price": 850,
+    "isAvailable": false,
+    "description": "Какао и специи. 250 г.",
+    "image": "images/coffee-guatemala-400.jpg",
+    "badge": "",
+    "rating": 4.6
+  },
+  {
+    "id": 6,
+    "title": "Индия",
+    "category": "coffee",
+    "price": 650,
+    "isAvailable": true,
+    "description": "Плотный вкус, мало кислотности. 250 г.",
+    "image": "images/coffee-india-400.jpg",
+    "badge": "",
+    "rating": 4.8
+  },
+  {
+    "id": 7,
+    "title": "Френч-пресс",
+    "category": "accessories",
+    "price": 1490,
+    "isAvailable": true,
+    "description": "Объём 600 мл.",
+    "image": "images/french-press-400.jpg",
+    "badge": "Новинка",
+    "rating": 4.8
+  },
+  {
+    "id": 8,
+    "title": "Турка",
+    "category": "accessories",
+    "price": 1190,
+    "isAvailable": true,
+    "description": "Медная, 350 мл.",
+    "image": "images/cezve-400.jpg",
+    "badge": "",
+    "rating": 4.8
+  },
+  {
+    "id": 9,
+    "title": "Воронка",
+    "category": "accessories",
+    "price": 1290,
+    "isAvailable": true,
+    "description": "Керамическая, на 1–2 чашки.",
+    "image": "images/pour-over-400.jpg",
+    "badge": "",
+    "rating": 4.8
+  },
+  {
+    "id": 10,
+    "title": "Кружка",
+    "category": "accessories",
+    "price": 490,
+    "isAvailable": true,
+    "description": "Керамическая, 350 мл.",
+    "image": "images/mug-400.jpg",
+    "badge": "Скидка",
+    "rating": 4.8
+  }
+]
